@@ -1,7 +1,7 @@
 # auto-subs-flatpak
 Please following the guidelines to install flatpak prerequistes:
 [Install Dependencies](https://docs.flatpak.org/en/latest/first-build.html)
---0
+
 First get the utlities from auto-subs:
 ```
 git clone git@github.com:tmoroney/auto-subs.github
